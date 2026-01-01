@@ -1,95 +1,122 @@
+:root {
+  --primary: #3f93fb;      /* Bleu BV Lab */
+  --bg-main: #fafafa;      /* Fond blanc */
+  --bg-soft: #f2f6fb;      /* Bulles bot (gris très clair) */
+  --text-dark: #040405;    /* Texte principal */
+  --border-soft: #e0e6ed;  /* Bordures légères */
+}
+
+/* =======================
+   CONTAINER
+======================= */
 .container {
   width: 360px;
-  height: 520px;
-  background: #0b0f19;
-  border-radius: 18px;
+  height: 500px;
   display: flex;
   flex-direction: column;
+  border-radius: 12px;
   overflow: hidden;
-  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-dark);
+  font-family: Arial, sans-serif;
+  border: 1px solid var(--border-soft);
 }
 
-/* HEADER */
+/* =======================
+   HEADER
+======================= */
 .header {
-  background: linear-gradient(180deg, #0b5cff, #4b8bff);
+  padding: 12px;
+  background: var(--primary);
   color: white;
-  padding: 14px;
+  font-weight: bold;
   text-align: center;
-  font-weight: 600;
-  font-size: 15px;
+  font-size: 16px;
 }
 
-/* MESSAGES ZONE */
+/* =======================
+   ZONE MESSAGES
+======================= */
 .messages {
   flex: 1;
   padding: 12px;
   overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  background: linear-gradient(180deg, #0b0f19, #020617);
+  background: var(--bg-main);
 }
 
-/* BULLE UTILISATEUR */
+/* =======================
+   MESSAGE UTILISATEUR
+======================= */
 .msgUser {
-  align-self: flex-end;
-  background: #0b5cff;
+  background: var(--primary);
   color: white;
   padding: 10px 14px;
-  border-radius: 16px 16px 4px 16px;
-  max-width: 75%;
-  font-size: 13px;
-  line-height: 1.4;
+  border-radius: 16px;
+  margin: 6px 0;
+  max-width: 80%;
+  align-self: flex-end;
 }
 
-/* BULLE BOT */
+/* =======================
+   MESSAGE BOT
+======================= */
 .msgBot {
-  align-self: flex-start;
-  background: #111827;
-  color: #e5e7eb;
+  background: var(--bg-soft);
+  color: var(--text-dark);
   padding: 10px 14px;
-  border-radius: 16px 16px 16px 4px;
-  max-width: 75%;
-  font-size: 13px;
-  line-height: 1.4;
+  border-radius: 16px;
+  margin: 6px 0;
+  max-width: 80%;
+  align-self: flex-start;
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
 }
 
-/* INPUT */
+/* =======================
+   LOGO BOT
+======================= */
+.botLogo {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* =======================
+   INPUT
+======================= */
 .inputArea {
   display: flex;
   gap: 8px;
-  padding: 10px;
-  border-top: 1px solid #1f2933;
-  background: #020617;
+  padding: 12px;
+  background: white;
+  border-top: 1px solid var(--border-soft);
 }
 
 .input {
   flex: 1;
-  background: #020617;
-  border: 1px solid #1f2933;
-  border-radius: 999px;
-  padding: 8px 12px;
-  color: white;
-  font-size: 13px;
-  outline: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border-soft);
+  background: white;
+  color: var(--text-dark);
 }
 
-.input::placeholder {
-  color: #9ca3af;
-}
-
-/* BOUTON */
+/* =======================
+   BOUTON ENVOYER
+======================= */
 .sendBtn {
-  background: #22c55e;
+  background: var(--primary);
+  color: white;
   border: none;
-  border-radius: 999px;
   padding: 8px 14px;
-  font-size: 13px;
-  font-weight: 500;
+  border-radius: 6px;
   cursor: pointer;
-  color: #022c22;
+  font-weight: bold;
 }
 
 .sendBtn:hover {
-  background: #16a34a;
+  opacity: 0.9;
 }
+

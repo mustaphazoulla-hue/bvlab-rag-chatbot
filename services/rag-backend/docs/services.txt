@@ -1,9 +1,19 @@
-BV Lab propose les services suivants :
-- Consulting en data
-- Conseil en développement d'IA
-- R&D Consulting
-- Support et maintenance des solutions IA
-- Preuve de concept (POC) pour projets IA
-- Développement de stratégies IA
-- Formation et renforcement des compétences en IA
-- Évaluation de la maturité IA des entreprises
+Section 1 : Conseil Stratégique et Diagnostic
+1.1. AI Readiness Assessment (Évaluation de préparation) : Avant de lancer un projet, BV Lab vérifie si vos données sont de bonne qualité et si votre infrastructure informatique peut supporter l'IA.
+
+1.2. AI Strategy Development : Création d'un plan d'action personnalisé pour s'assurer que l'IA servira réellement à augmenter votre chiffre d'affaires ou réduire vos coûts.
+
+Section 2 : Conception et Réalisation Technique
+2.1. AI Proof of Concept (PoC) : Création d'une version miniature de votre idée d'IA pour tester sa faisabilité en quelques semaines.
+
+2.2. AI Development Consulting : Développement complet de logiciels intelligents (Chatbots, moteurs de recommandation, automatisation).
+
+2.3. R&D Consulting : Accompagnement pour les entreprises qui veulent innover et créer des technologies qui n'existent pas encore sur le marché.
+
+Section 3 : Optimisation des Données et Maintenance
+3.1. Data Management Consulting : Aide à organiser les bases de données pour qu'elles soient propres, sécurisées et faciles à analyser.
+
+3.2. Support et Maintenance de l'IA : Une fois l'IA installée, BV Lab s'assure qu'elle reste précise dans le temps et qu'elle ne fait pas d'erreurs suite à de nouvelles données.
+
+Section 4 : Accompagnement Humain
+4.1. Training and Capacity Building : Formations sur mesure pour que les employés de l'entreprise comprennent comment travailler avec les nouveaux outils d'intelligence artificielle.

@@ -47,8 +47,16 @@ export default function WidgetPage() {
       <div className={styles.messages}>
         {messages.map((m, i) => (
           <div key={i} className={m.from === "user" ? styles.msgUser : styles.msgBot}>
-            {m.text}
-          </div>
+  {m.from === "bot" && (
+    <img
+      src="/bvlab-logo.svg"
+      alt="BV Lab"
+      className={styles.botLogo}
+    />
+  )}
+  <span>{m.text}</span>
+</div>
+
         ))}
         {loading && <div className={styles.msgBot}>...</div>}
       </div>
